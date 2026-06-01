@@ -59,7 +59,7 @@
   },
   "modules": {
     "avoidMobs": true,
-    "combat": falsw,
+    "combat": false,
     "beds": false,
     "chat": false,
     "console-commands": true
